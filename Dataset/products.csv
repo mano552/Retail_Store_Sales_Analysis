@@ -1,0 +1,26 @@
+Product_ID,Category,Product_Name,Unit_Price,Profit_Margin
+P001,Electronics,Laptop,120000,0.25
+P002,Electronics,Mouse,2500,0.25
+P003,Electronics,Keyboard,4500,0.25
+P004,Electronics,Monitor,35000,0.25
+P005,Electronics,Printer,28000,0.25
+P006,Grocery,Rice (5kg),1800,0.12
+P007,Grocery,Sugar (5kg),900,0.12
+P008,Grocery,Tea,1200,0.12
+P009,Grocery,Cooking Oil,3200,0.12
+P010,Grocery,Milk Pack,350,0.12
+P011,Clothing,T-Shirt,1800,0.3
+P012,Clothing,Jeans,4200,0.3
+P013,Clothing,Jacket,6500,0.3
+P014,Clothing,Shoes,7200,0.3
+P015,Clothing,Shirt,2500,0.3
+P016,Furniture,Chair,7500,0.28
+P017,Furniture,Table,15000,0.28
+P018,Furniture,Sofa,80000,0.28
+P019,Furniture,Bed,95000,0.28
+P020,Furniture,Cabinet,40000,0.28
+P021,Beauty,Perfume,6500,0.35
+P022,Beauty,Lipstick,1200,0.35
+P023,Beauty,Face Wash,850,0.35
+P024,Beauty,Cream,1100,0.35
+P025,Beauty,Shampoo,950,0.35
